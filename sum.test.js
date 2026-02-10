@@ -1,4 +1,4 @@
-import sum from "./sum";
+import sum from "./sum.js";
 
 describe("Test for sum function", () => {
   test("adds 2 + 2 to euals 4", () => {
